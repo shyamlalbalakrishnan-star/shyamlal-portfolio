@@ -398,3 +398,16 @@ main{padding:92px 4vw 4vw}.panel{max-width:1400px;margin:0 auto 28px;position:re
     font-size: 10px;
   }
 }
+.skills-ribbon {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.skills-track {
+    display: flex;
+    width: max-content;
+    white-space: nowrap;
+    animation: scroll 25s linear infinite;
+}
