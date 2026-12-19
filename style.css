@@ -84,14 +84,15 @@ main{padding:92px 4vw 4vw}.panel{max-width:1400px;margin:0 auto 28px;position:re
 }
 
 .portrait-shape {
-  position: absolute;
-  width: 90%;
-  height: 75%;
-  bottom: 5%;
-  right: 0;
-  background: var(--accent);
-  border-radius: 48% 52% 12% 35%;
-  transform: rotate(-5deg);
+    position: absolute;
+    width: 78%;
+    height: 82%;
+    bottom: 4%;
+    right: 8%;
+    background: var(--accent);
+    border-radius: 48% 52% 44% 56% / 42% 45% 55% 58%;
+    transform: rotate(-8deg);
+    z-index: 0;
 }
 
 .hero-portrait img {
