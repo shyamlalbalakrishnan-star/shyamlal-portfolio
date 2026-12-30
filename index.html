@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,6 +6,91 @@
   <meta name="description" content="Shyamlal CB — Video Editor. Cinematic edits, social media reels, interviews and promotional films.">
   <title>Shyamlal CB | Video Editor</title>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ABOUT SECTION */
+    .about.about-bg-section {
+      position: relative !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: flex-end !important;
+      min-height: 680px;
+      padding: 110px 10% !important;
+      gap: 0 !important;
+      overflow: hidden;
+      background-color: #090b0f !important;
+      background-image:
+        linear-gradient(90deg,
+          rgba(9,11,15,.02) 0%,
+          rgba(9,11,15,.12) 35%,
+          rgba(9,11,15,.78) 58%,
+          rgba(9,11,15,.96) 100%),
+        url("assetsabout-background.jpg.png") !important;
+      background-size: cover !important;
+      background-position: center center !important;
+      background-repeat: no-repeat !important;
+    }
+
+    .about-bg-section .section-number {
+      position: absolute;
+      top: 36px;
+      left: 10%;
+      z-index: 2;
+    }
+
+    .about-bg-section .about-copy {
+      position: relative;
+      z-index: 2;
+      width: min(48%, 540px);
+      max-width: 540px;
+      margin-left: auto;
+    }
+
+    @media (max-width: 850px) {
+      .about.about-bg-section {
+        min-height: 620px;
+        padding: 100px 7% 70px !important;
+        background-position: 38% center !important;
+      }
+
+      .about-bg-section .section-number {
+        left: 7%;
+      }
+
+      .about-bg-section .about-copy {
+        width: 54%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .about.about-bg-section {
+        display: flex !important;
+        align-items: flex-end !important;
+        justify-content: flex-start !important;
+        min-height: 720px;
+        padding: 100px 8% 55px !important;
+        background-position: 30% center !important;
+        background-image:
+          linear-gradient(180deg,
+            rgba(9,11,15,.02) 0%,
+            rgba(9,11,15,.18) 34%,
+            rgba(9,11,15,.94) 65%,
+            rgba(9,11,15,.99) 100%),
+          url("assetsabout-background.jpg.png") !important;
+      }
+
+      .about-bg-section .section-number {
+        top: 28px;
+        left: 8%;
+      }
+
+      .about-bg-section .about-copy {
+        width: 100%;
+        max-width: none;
+        margin: auto 0 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -30,7 +114,6 @@
 
     <!-- HERO SECTION -->
     <section class="hero panel" id="home">
-
       <div class="hero-copy">
         <p class="eyebrow">HELLO THERE! I'M</p>
 
@@ -48,7 +131,6 @@
 
         <div class="hero-actions">
           <a class="pill solid" href="#portfolio">VIEW MY WORK ↗</a>
-
           <a class="pill outline" href="Shyamlal-CB-CV.pdf" download>
             DOWNLOAD CV ↓
           </a>
@@ -60,14 +142,12 @@
         <img src="profile.01.png" alt="Shyamlal CB">
         <span class="hero-tag">VIDEO EDITOR</span>
       </div>
-
     </section>
 
 
     <!-- HERO RIBBON -->
     <div class="hero-ribbon">
       <div class="ribbon-track">
-
         <div class="ribbon-group">
           <span>VIDEO EDITING ✳</span>
           <span>COLOR GRADING ✳</span>
@@ -87,14 +167,12 @@
           <span>PROMOTIONAL VIDEOS ✳</span>
           <span>ADOBE CERTIFIED ✳</span>
         </div>
-
       </div>
     </div>
 
 
     <!-- ABOUT SECTION -->
-    <section class="about panel" id="about">
-
+    <section class="about panel about-bg-section" id="about">
       <div class="section-number">01 — ABOUT</div>
 
       <div class="about-copy">
@@ -118,115 +196,100 @@
           LET'S CREATE SOMETHING ↗
         </a>
       </div>
-
-      <div class="portrait-frame">
-        <img class="profile-photo" src="profile.01.png"
-             alt="Shyamlal CB - Video Editor">
-        <div class="portrait-caption">SHYAMLAL CB / VIDEO EDITOR</div>
-      </div>
-
     </section>
 
 
     <!-- SOFTWARE & CREATIVE SKILLS -->
     <section class="software panel" id="software">
 
-  <div class="software-content">
+      <div class="software-content">
+        <p class="eyebrow">MY SKILLS</p>
+        <h2>Technologies I Use</h2>
 
-    <p class="eyebrow">MY SKILLS</p>
-    <h2>Technologies I Use</h2>
+        <div class="skills-grid">
 
-    <div class="skills-grid">
-
-      <div class="skills-column">
-        <div class="skill">
-          <div><span>Adobe Premiere Pro</span><b>95%</b></div>
-          <i><em style="width:95%"></em></i>
-        </div>
-
-        <div class="skill">
-          <div><span>Adobe After Effects</span><b>88%</b></div>
-          <i><em style="width:88%"></em></i>
-        </div>
-      </div>
-
-      <div class="skills-column">
-        <div class="skill">
-          <div><span>DaVinci Resolve</span><b>90%</b></div>
-          <i><em style="width:90%"></em></i>
-        </div>
-
-        <div class="skill">
-          <div><span>Graphic Design</span><b>72%</b></div>
-          <i><em style="width:72%"></em></i>
-        </div>
-      </div>
-
-      <div class="skills-column">
-        <div class="skill">
-          <div><span>AI Tools</span><b>45%</b></div>
-          <i><em style="width:45%"></em></i>
-        </div>
-
-        <div class="skill">
-          <div><span>Videography</span><b>40%</b></div>
-          <i><em style="width:40%"></em></i>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-</section>
-
-        <!-- ADDITIONAL CREATIVE SKILLS -->
-        <div class="software-category additional">
-
-          <p class="eyebrow">02 / ADDITIONAL CREATIVE SKILLS</p>
-
-          <div class="creative-skills">
-
-            <div class="creative-skill">
-              <span class="skill-icon">✦</span>
-              <div>
-                <h3>Graphic Design</h3>
-                <p>Basic Knowledge</p>
-              </div>
+          <div class="skills-column">
+            <div class="skill">
+              <div><span>Adobe Premiere Pro</span><b>95%</b></div>
+              <i><em style="width:95%"></em></i>
             </div>
 
-            <div class="creative-skill">
-              <span class="skill-icon">✧</span>
-              <div>
-                <h3>AI Tools</h3>
-                <p>AI-Assisted Creative Workflow</p>
-              </div>
+            <div class="skill">
+              <div><span>Adobe After Effects</span><b>88%</b></div>
+              <i><em style="width:88%"></em></i>
             </div>
-
-            <div class="creative-skill">
-              <span class="skill-icon">◉</span>
-              <div>
-                <h3>Videography</h3>
-                <p>Basic Knowledge</p>
-              </div>
-            </div>
-
           </div>
-        </div>
 
+          <div class="skills-column">
+            <div class="skill">
+              <div><span>DaVinci Resolve</span><b>90%</b></div>
+              <i><em style="width:90%"></em></i>
+            </div>
+
+            <div class="skill">
+              <div><span>Graphic Design</span><b>72%</b></div>
+              <i><em style="width:72%"></em></i>
+            </div>
+          </div>
+
+          <div class="skills-column">
+            <div class="skill">
+              <div><span>AI Tools</span><b>45%</b></div>
+              <i><em style="width:45%"></em></i>
+            </div>
+
+            <div class="skill">
+              <div><span>Videography</span><b>40%</b></div>
+              <i><em style="width:40%"></em></i>
+            </div>
+          </div>
+
+        </div>
       </div>
+
+      <!-- ADDITIONAL CREATIVE SKILLS -->
+      <div class="software-category additional">
+        <p class="eyebrow">02 / ADDITIONAL CREATIVE SKILLS</p>
+
+        <div class="creative-skills">
+
+          <div class="creative-skill">
+            <span class="skill-icon">✦</span>
+            <div>
+              <h3>Graphic Design</h3>
+              <p>Basic Knowledge</p>
+            </div>
+          </div>
+
+          <div class="creative-skill">
+            <span class="skill-icon">✧</span>
+            <div>
+              <h3>AI Tools</h3>
+              <p>AI-Assisted Creative Workflow</p>
+            </div>
+          </div>
+
+          <div class="creative-skill">
+            <span class="skill-icon">◉</span>
+            <div>
+              <h3>Videography</h3>
+              <p>Basic Knowledge</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </section>
 
 
     <!-- RESUME & EXPERIENCE -->
     <section class="resume panel" id="resume">
-
       <div class="section-number">03 — EXPERIENCE & APPROACH</div>
 
       <div class="resume-grid">
 
-        <!-- CREATIVE WORK -->
         <div class="resume-column">
-
           <p class="eyebrow">01 / CREATIVE WORK</p>
           <h3>WHAT I DO</h3>
 
@@ -237,13 +300,9 @@
               Motion Graphics
             </p>
           </div>
-
         </div>
 
-
-        <!-- EXPERIENCE -->
         <div class="resume-column experience">
-
           <p class="eyebrow">02 / EXPERIENCE</p>
           <h3>WHERE I'VE WORKED</h3>
 
@@ -290,13 +349,9 @@
               Professional creative workflow and visual storytelling.
             </p>
           </div>
-
         </div>
 
-
-        <!-- APPROACH & PERSONAL SKILLS -->
         <div class="resume-column right-column">
-
           <p class="eyebrow">04 / MY APPROACH</p>
           <h3>WHAT I BRING</h3>
 
@@ -311,7 +366,6 @@
 
           <div class="mini-block">
             <p class="eyebrow">05 / PERSONAL SKILLS</p>
-
             <div class="tags">
               <span>Creativity</span>
               <span>Teamwork</span>
@@ -325,7 +379,6 @@
             <p class="eyebrow">06 / LANGUAGES</p>
             <p>Malayalam · English</p>
           </div>
-
         </div>
 
       </div>
@@ -334,11 +387,9 @@
 
     <!-- PORTFOLIO SECTION -->
     <section class="portfolio panel" id="portfolio">
-
       <div class="section-number">04 — SELECTED WORK</div>
 
       <div class="portfolio-heading">
-
         <div>
           <p class="eyebrow">A FEW THINGS I'VE PUT TOGETHER</p>
           <h2>THE <span>SHOWREEL</span></h2>
@@ -349,7 +400,6 @@
           Replace these sample tiles with your own video links
           and thumbnails.
         </p>
-
       </div>
 
       <div class="work-grid">
@@ -392,7 +442,6 @@
 
     <!-- CONTACT SECTION -->
     <section class="contact panel" id="contact">
-
       <div class="section-number">05 — CONTACT</div>
 
       <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
@@ -405,9 +454,7 @@
       </p>
 
       <div class="contact-links">
-
         <a href="mailto:shyamlalbalakrishnan@gmail.com">EMAIL ↗</a>
-
         <a href="tel:+919633993329">CALL ↗</a>
 
         <a href="https://wa.me/919633993329"
@@ -418,7 +465,6 @@
 
         <a href="https://www.behance.net/Videoeditor-Can-Channel"
            target="_blank" rel="noreferrer">BEHANCE ↗</a>
-
       </div>
 
       <footer>
@@ -426,7 +472,6 @@
         <span>EDIT WITH INTENTION.</span>
         <a href="#home">BACK TO TOP ↑</a>
       </footer>
-
     </section>
 
   </main>
